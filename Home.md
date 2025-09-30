@@ -6,7 +6,7 @@ Aquí encontrarás toda la documentación organizada por secciones: **instalaci�
 
 ## 🚀 Instalación y despliegue
 
-* [[⚙️ Guía de instalación local](https://chatgpt.com/c/Gu%C3%ADa-de-instalaci%C3%B3n-local)](./Guía-de-instalación-local)
+* [[⚙️ Guía de instalación local](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%E2%9A%99%EF%B8%8F-Gu%C3%ADa-de-instalaci%C3%B3n-local)]
 * [[🌐 Guía de despliegue en la nube](https://chatgpt.com/c/Gu%C3%ADa-de-despliegue-en-la-nube)](./Guía-de-despliegue-en-la-nube)
 
 ---
