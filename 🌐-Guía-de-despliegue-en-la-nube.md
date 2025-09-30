@@ -1,6 +1,4 @@
 
-# 🌐 Guía de despliegue en la nube
-
 Esta guía explica cómo desplegar la aplicación para que sea accesible desde internet, usando un proveedor de **hosting de contenedores** con servicios gestionados de **Postgres** y **Redis**.
 
 ---
