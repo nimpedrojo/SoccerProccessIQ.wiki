@@ -1,5 +1,3 @@
-# 🏟️ Proyecto de Integración FutbolAragón ↔ Gesdep ↔ Google Sheets
-
 ## 📌 Objetivo
 
 Este proyecto conecta **fuentes de datos de fútbol amateur** con las herramientas de gestión y análisis usadas en el club:
