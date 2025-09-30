@@ -21,23 +21,22 @@ Aquí encontrarás toda la documentación organizada por secciones: **instalaci�
 
 ## ⚽ Integraciones externas
 
-* [[📖 Guía de scraping FutbolAragón](https://chatgpt.com/c/Gu%C3%ADa-de-scraping-FutbolArag%C3%B3n)](./Guía-de-scraping-FutbolAragón)
-* [[📖 Guía de automatización Gesdep (RPA)](https://chatgpt.com/c/Gu%C3%ADa-de-automatizaci%C3%B3n-Gesdep-RPA)](./Guía-de-automatización-Gesdep-RPA)
-* [[📖 Guía de integración con Google Sheets](https://chatgpt.com/c/Gu%C3%ADa-de-integraci%C3%B3n-con-Google-Sheets)](./Guía-de-integración-con-Google-Sheets)
+* [[📖 Guía de scraping FutbolAragón](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%93%96-Gu%C3%ADa-de-scraping-FutbolArag%C3%B3n)]
+* [[📖 Guía de automatización Gesdep (RPA)](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%93%96-Gu%C3%ADa-de-automatizaci%C3%B3n-Gesdep-(RPA))]
+* [[📖 Guía de integración con Google Sheets](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%93%96-Gu%C3%ADa-de-integraci%C3%B3n-con-Google-Sheets)]
 
 ---
 
 ## 🖥️ Panel web
 
-* [[🖥️ Manual de uso del panel web](https://chatgpt.com/c/Manual-de-uso-del-panel-web)](./Manual-de-uso-del-panel-web)
-* [[🎨 Mockups del panel web](https://chatgpt.com/c/Mockups-del-Panel-Web)](./Mockups-del-Panel-Web)
-* [[🎨 Guía de estilos (UI)](https://chatgpt.com/c/Gu%C3%ADa-de-estilos-UI)](./Guía-de-estilos-UI)
-* [[📖 Roadmap visual y navegación](https://chatgpt.com/c/Roadmap-visual-y-navegaci%C3%B3n)](./Roadmap-visual-y-navegación)
+* [[🖥️ Manual de uso del panel web](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%96%A5%EF%B8%8F-Manual-de-uso-del-Panel-Web)]
+* [[🎨 Mockups del panel web](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%8E%A8-Mockups-del-Panel-Web)]
+* [[🎨 Guía de estilos (UI)](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%8E%A8-Gu%C3%ADa-de-estilos-(UI))]
+* [[📖 Roadmap visual y navegación](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%93%96-Roadmap-visual-y-navegaci%C3%B3n)]
 
 ---
 
 ## ✅ QA y documentación
 
-* [[🧪 QA y pruebas automáticas](https://chatgpt.com/c/QA-y-pruebas-autom%C3%A1ticas)](./QA-y-pruebas-automáticas)
-* 📖 Manual de usuario final *(pendiente de redacción)*
+* [[🧪 QA y pruebas automáticas](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%93%96-QA-y-Pruebas-Autom%C3%A1ticas)]
 
