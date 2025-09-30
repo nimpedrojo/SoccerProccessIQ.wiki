@@ -6,7 +6,7 @@ Para poder seguir el estado actual del proyecto:
  * [[Dashboard](https://github.com/users/nimpedrojo/projects/2)]
 
 ---
-## Descripcion del proyecto
+## 🏟️ Descripcion del proyecto
 
 * [[🏟️ Descripcion del proyecto](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%8F%9F%EF%B8%8F-Home-SoccerProccessIQ)]
 
