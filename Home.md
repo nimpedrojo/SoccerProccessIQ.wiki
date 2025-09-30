@@ -8,7 +8,7 @@ Para poder seguir el estado actual del proyecto:
 ---
 ## Descripcion del proyecto
 
-* [[⚙️ Descripcion del proyecto](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%8F%9F%EF%B8%8F-Proyecto-de-Integraci%C3%B3n-FutbolArag%C3%B3n-%E2%86%94-Gesdep-%E2%86%94-Google-Sheets)]
+* [[🏟️ Descripcion del proyecto](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%8F%9F%EF%B8%8F-Home-SoccerProccessIQ)]
 
 
 ---
