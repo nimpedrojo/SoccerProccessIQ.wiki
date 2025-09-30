@@ -1,1 +1,44 @@
-Welcome to the SoccerProccessIQ wiki!
+
+Bienvenido a la wiki del proyecto.
+Aquí encontrarás toda la documentación organizada por secciones: **instalación, despliegue, diseño, operación, seguridad y QA**.
+
+---
+
+## 🚀 Instalación y despliegue
+
+* [[⚙️ Guía de instalación local](https://chatgpt.com/c/Gu%C3%ADa-de-instalaci%C3%B3n-local)](./Guía-de-instalación-local)
+* [[🌐 Guía de despliegue en la nube](https://chatgpt.com/c/Gu%C3%ADa-de-despliegue-en-la-nube)](./Guía-de-despliegue-en-la-nube)
+
+---
+
+## 🗄️ Datos y arquitectura
+
+* [[🗄️ Esquema de base de datos](https://chatgpt.com/c/Esquema-de-base-de-datos)](./Esquema-de-base-de-datos)
+* [[📖 Orquestación y Jobs programados](https://chatgpt.com/c/Orquestaci%C3%B3n-y-Jobs-programados)](./Orquestación-y-Jobs-programados)
+* [[🔍 Observabilidad y logs](https://chatgpt.com/c/Observabilidad-y-logs)](./Observabilidad-y-logs)
+* [[🔒 Seguridad y gestión de credenciales](https://chatgpt.com/c/Seguridad-y-gesti%C3%B3n-de-credenciales)](./Seguridad-y-gestión-de-credenciales)
+
+---
+
+## ⚽ Integraciones externas
+
+* [[📖 Guía de scraping FutbolAragón](https://chatgpt.com/c/Gu%C3%ADa-de-scraping-FutbolArag%C3%B3n)](./Guía-de-scraping-FutbolAragón)
+* [[📖 Guía de automatización Gesdep (RPA)](https://chatgpt.com/c/Gu%C3%ADa-de-automatizaci%C3%B3n-Gesdep-RPA)](./Guía-de-automatización-Gesdep-RPA)
+* [[📖 Guía de integración con Google Sheets](https://chatgpt.com/c/Gu%C3%ADa-de-integraci%C3%B3n-con-Google-Sheets)](./Guía-de-integración-con-Google-Sheets)
+
+---
+
+## 🖥️ Panel web
+
+* [[🖥️ Manual de uso del panel web](https://chatgpt.com/c/Manual-de-uso-del-panel-web)](./Manual-de-uso-del-panel-web)
+* [[🎨 Mockups del panel web](https://chatgpt.com/c/Mockups-del-Panel-Web)](./Mockups-del-Panel-Web)
+* [[🎨 Guía de estilos (UI)](https://chatgpt.com/c/Gu%C3%ADa-de-estilos-UI)](./Guía-de-estilos-UI)
+* [[📖 Roadmap visual y navegación](https://chatgpt.com/c/Roadmap-visual-y-navegaci%C3%B3n)](./Roadmap-visual-y-navegación)
+
+---
+
+## ✅ QA y documentación
+
+* [[🧪 QA y pruebas automáticas](https://chatgpt.com/c/QA-y-pruebas-autom%C3%A1ticas)](./QA-y-pruebas-automáticas)
+* 📖 Manual de usuario final *(pendiente de redacción)*
+
