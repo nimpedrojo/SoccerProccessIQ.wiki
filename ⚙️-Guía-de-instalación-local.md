@@ -1,5 +1,3 @@
-# ⚙️ Guía de instalación local
-
 Esta guía explica cómo poner en marcha el proyecto **en tu máquina local** para desarrollo y pruebas.
 
 ---
