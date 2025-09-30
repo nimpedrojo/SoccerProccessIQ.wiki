@@ -5,6 +5,11 @@ Aquí encontrarás toda la documentación organizada por secciones: **instalaci�
 Para poder seguir el estado actual del proyecto: 
  * [[Dashboard](https://github.com/users/nimpedrojo/projects/2)]
 
+---
+## Descripcion del proyecto
+
+* [[⚙️ Guía de instalación local](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%8F%9F%EF%B8%8F-Proyecto-de-Integraci%C3%B3n-FutbolArag%C3%B3n-%E2%86%94-Gesdep-%E2%86%94-Google-Sheets)]
+
 
 ---
 
