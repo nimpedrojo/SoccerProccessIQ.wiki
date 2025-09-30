@@ -7,16 +7,15 @@ Aquí encontrarás toda la documentación organizada por secciones: **instalaci�
 ## 🚀 Instalación y despliegue
 
 * [[⚙️ Guía de instalación local](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%E2%9A%99%EF%B8%8F-Gu%C3%ADa-de-instalaci%C3%B3n-local)]
-* [[🌐 Guía de despliegue en la nube](https://chatgpt.com/c/Gu%C3%ADa-de-despliegue-en-la-nube)](./Guía-de-despliegue-en-la-nube)
-
+* [[🌐 Guía de despliegue en la nube](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%8C%90-Gu%C3%ADa-de-despliegue-en-la-nube)]
 ---
 
 ## 🗄️ Datos y arquitectura
 
-* [[🗄️ Esquema de base de datos](https://chatgpt.com/c/Esquema-de-base-de-datos)](./Esquema-de-base-de-datos)
-* [[📖 Orquestación y Jobs programados](https://chatgpt.com/c/Orquestaci%C3%B3n-y-Jobs-programados)](./Orquestación-y-Jobs-programados)
-* [[🔍 Observabilidad y logs](https://chatgpt.com/c/Observabilidad-y-logs)](./Observabilidad-y-logs)
-* [[🔒 Seguridad y gestión de credenciales](https://chatgpt.com/c/Seguridad-y-gesti%C3%B3n-de-credenciales)](./Seguridad-y-gestión-de-credenciales)
+* [[🗄️ Esquema de base de datos](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%97%84%EF%B8%8F-Esquema-de-base-de-datos)]
+* [[📖 Orquestación y Jobs programados](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%93%96-Orquestaci%C3%B3n-y-Jobs-programados)]
+* [[🔍 Observabilidad y logs](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%93%96-Observabilidad-y-Logs)]
+* [[🔒 Seguridad y gestión de credenciales](https://github.com/nimpedrojo/SoccerProccessIQ/wiki/%F0%9F%93%96-Seguridad-y-gesti%C3%B3n-de-credenciales)]
 
 ---
 
