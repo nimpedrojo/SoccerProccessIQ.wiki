@@ -38,11 +38,11 @@ Esta página muestra cómo se conectan las **pantallas del panel web** entre sí
 
 ```mermaid
 flowchart TD
-  A[🏠 Inicio / Dashboard]
-  B[📊 Cambios detectados (Diffs)]
-  C[📝 Publicación en Gesdep]
-  D[📑 Sincronización con Google Sheets]
-  E[🔍 Observabilidad / Logs]
+  A[Inicio / Dashboard]
+  B[Cambios detectados (Diffs)]
+  C[Publicación en Gesdep]
+  D[Sincronización con Google Sheets]
+  E[Observabilidad / Logs]
 
   A --> B
   A --> C
@@ -52,6 +52,7 @@ flowchart TD
   B --> C
   B --> D
   C --> E
+
 ```
 
 ---
