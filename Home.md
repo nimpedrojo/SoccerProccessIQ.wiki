@@ -1,8 +1,9 @@
 
 Bienvenido a la wiki del proyecto.
 Aquí encontrarás toda la documentación organizada por secciones: **instalación, despliegue, diseño, operación, seguridad y QA**.
+
 Para poder seguir el estado actual del proyecto: 
-> > > * [[Dashboard](https://github.com/users/nimpedrojo/projects/2)]
+ * [[Dashboard](https://github.com/users/nimpedrojo/projects/2)]
 
 
 ---
